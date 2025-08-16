@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libro de Cumpleaños para Papá</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="Felicitaciones.js"></script>
+    <link rel="stylesheet" href="Felicitaciones.css">
+</head>
+<body>
+    <div class="instructions" id="instructions">
+        Haz clic en el moño para empezar
+    </div>
+    
+    <div class="book-container">
+        <div class="ribbon-bow" id="ribbonBow" onclick="removeRibbon()">
+            <div class="bow">
+                <div class="bow-center"></div>
+            </div>
+            <div class="ribbon-tail"></div>
+        </div>
+        
+        <div class="book" id="book">
+            <!-- Portada -->
+            <div class="page cover active" id="page0">
+                <div class="decoration">🎉</div>
+                <h1>Feliz Cumpleaños</h1>
+                <h2>Papá te deseamos</h2>
+                <h2>¡Muchas felicidades!</h2>
+                <div class="decoration">🎂</div>
+                <p style="margin-top: 25px; font-size: 1em; opacity: 0.8;">
+                    Un regalo lleno de amor de tu familia
+                </p>
+            </div>
+            
+            <!-- Página 1: Hermanito pequeño -->
+            <div class="page page1" id="page1">
+                <div class="page-content">
+                    <h2>Tu hijo pequeño <i class="heart fas fa-heart"></i></h2>
+                    <p>Querido papá, aunque soy pequeño, mi amor por ti es muy grande. Gracias por todas las veces que me cargas, por los juegos y por siempre tener tiempo para mí.</p>
+                    <p>Eres el mejor papá del mundo y espero que tengas un día súper especial lleno de sorpresas y mucha felicidad.</p>
+                    <div class="signature">Con todo mi amor,<br>Tu pequeño ❤️</div>
+                </div>
+            </div>
+            
+            <!-- Página 2: Hermano mediano -->
+            <div class="page page2" id="page2">
+                <div class="page-content">
+                    <h2>Tu hijo mediano <i class="heart fas fa-heart"></i></h2>
+                    <p>Papá, en este día tan especial quiero decirte lo agradecido que estoy de tenerte como mi papá. Siempre has sido mi ejemplo a seguir.</p>
+                    <p>Gracias por enseñarme tantas cosas, por apoyarme en mis sueños y por demostrarme que con esfuerzo todo se puede lograr.</p>
+                    <div class="signature">Con admiración y cariño,<br>Tu hijo que te adora 🌟</div>
+                </div>
+            </div>
+            
+            <!-- Página 3: Mamá -->
+            <div class="page page3" id="page3">
+                <div class="page-content">
+                    <h2>Tu esposa <i class="heart fas fa-heart"></i></h2>
+                    <p>Mi amor, hoy celebramos otro año de tu vida y no puedo estar más agradecida por compartir este camino contigo.</p>
+                    <p>Eres un esposo maravilloso, un padre excepcional y mi mejor compañero de vida. Gracias por tu amor incondicional y por hacer de nuestra familia un lugar lleno de felicidad.</p>
+                    <div class="signature">Para siempre tuya,<br>Tu esposa que te ama 💕</div>
+                </div>
+            </div>
+            
+            <!-- Página 4: Hijo programador -->
+            <div class="page page4" id="page4">
+                <div class="page-content">
+                    <h2>Tu hijo mayor <i class="heart fas fa-heart"></i></h2>
+                    <p>Papá, así como en la programación cada línea de código tiene un propósito, cada día contigo ha construido quien soy hoy.</p>
+                    <p>Gracias por ser mi mentor en la vida, por enseñarme valores que ningún lenguaje podría expresar y por creer siempre en mis proyectos.</p>
+                    <div class="signature">Con amor infinito,<br>Tu hijo techie 💻</div>
+                </div>
+            </div>
+            
+            <!-- Página 5: Imagen final -->
+            <div class="page page5" id="page5">
+                <div class="page-content">
+                    <h2>¡Los mejores deseos! <i class="heart fas fa-heart"></i></h2>
+                    <div style="font-size: 3em; margin: 20px 0;">🎊🎉</div>
+                    <p style="font-size: 1.3em; font-weight: bold; margin-bottom: 20px;">
+                        "La vida es una celebración y tú eres la razón de nuestra alegría"
+                    </p>
+                    <p>Que este nuevo año esté lleno de bendiciones y momentos especiales.</p>
+                    <div class="signature">Con todo nuestro amor,<br>Tu familia ❤️</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="page-indicator" id="pageIndicator" style="display: none;">
+            <div class="dot active"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+        
+        <div class="navigation" id="navigation" style="display: none;">
+            <button class="nav-btn" id="prevBtn" onclick="prevPage()">
+                <i class="fas fa-chevron-left"></i> Anterior
+            </button>
+            <button class="nav-btn" id="nextBtn" onclick="nextPage()">
+                Siguiente <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+</body>
+</html>
